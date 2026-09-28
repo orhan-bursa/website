@@ -13,6 +13,11 @@ const LINKS = [
 	{
 		label: 'contact',
 		path: 'mailto:bursaorhann@gmail.com/'
+	},
+	{
+		label: 'cv',
+		path: '/cv.pdf',
+		download: 'Orhan-Bursa-CV.pdf'
 	}
 ]
 
@@ -30,6 +35,7 @@ export default function Hero() {
 						key={link.label}
 						href={link.path}
 						className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
+						download={link?.download}
 					>
 						<p>{link.label}</p>
 					</Link>

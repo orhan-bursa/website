@@ -3,10 +3,6 @@
 import Link from 'next/link'
 
 const LINKS = [
-	// {
-	// 	label: 'email',
-	// 	path: 'mailto:bursaorhann@gmail.com/'
-	// },
 	{
 		label: 'github',
 		path: 'https://github.com/orhan-bursa/'
@@ -14,7 +10,10 @@ const LINKS = [
 	{
 		label: 'linkedin',
 		path: 'https://www.linkedin.com/in/orhanbursa/'
-	},
+	}
+]
+
+const SOCIALS = [
 	{
 		label: 'bluesky',
 		path: 'https://bsky.app/profile/orhanbursadev.bsky.social'
@@ -45,8 +44,23 @@ export default function Footer() {
 					</p>
 
 					<p className="text-foreground/60">or reach out to me from</p>
-					<ul className="flex gap-2">
+					<ul className="mb-2 flex gap-2">
 						{LINKS.map(link => (
+							<Link
+								key={link.label}
+								target="_blank"
+								rel="noopener noreferrer"
+								href={link.path}
+								className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
+							>
+								<p>{link.label}</p>
+							</Link>
+						))}
+					</ul>
+
+					<p className="text-foreground/60">socials</p>
+					<ul className="flex gap-2">
+						{SOCIALS.map(link => (
 							<Link
 								key={link.label}
 								target="_blank"

@@ -130,6 +130,28 @@ const TECH_STACK_GROUPED = [
 		]
 	},
 	{
+		key: 'security',
+		label: 'Security',
+		items: [
+			{
+				key: 'zap',
+				label: 'Zap Scan'
+			},
+			{
+				key: 'dependabot',
+				label: 'Dependabot'
+			},
+			{
+				key: 'scrut',
+				label: 'Scrut Automation'
+			},
+			{
+				key: 'semgrep',
+				label: 'Semgrep'
+			}
+		]
+	},
+	{
 		key: 'other',
 		label: 'Other Tools & Frameworks',
 		items: [

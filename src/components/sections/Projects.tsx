@@ -34,12 +34,12 @@ const PROJECTS = [
 		public: true,
 		repo_url: 'https://github.com/orhan-bursa/hilalvisits-web'
 	},
-	{
-		title: 'KLC Works',
-		description: 'Architecture Studio Website',
-		stack: ['Nextjs', 'Typescript', 'Tailwind'],
-		url: 'https://klcworks.io/'
-	},
+	// {
+	// 	title: 'KLC Works',
+	// 	description: 'Architecture Studio Website',
+	// 	stack: ['Nextjs', 'Typescript', 'Tailwind'],
+	// 	url: 'https://klcworks.io/'
+	// },
 	{
 		title: 'Link Shelf',
 		description: 'Desktop App for Link Management',
