@@ -7,183 +7,71 @@ const TECH_STACK_GROUPED = [
 		key: 'frontend',
 		label: 'Frontend',
 		items: [
-			{
-				key: 'javascript',
-				label: 'Javascript'
-			},
-			{
-				key: 'typescript',
-				label: 'Typescript'
-			},
-			{
-				key: 'next',
-				label: 'Next'
-			},
-			{
-				key: 'vite',
-				label: 'Vite'
-			},
-			{
-				key: 'react',
-				label: 'React'
-			},
-			{
-				key: 'tailwind',
-				label: 'Tailwind'
-			},
-			{
-				key: 'tanstack',
-				label: 'Tanstack'
-			},
-			{
-				key: 'shadcn',
-				label: 'shadcn'
-			},
-			{
-				key: 'mui',
-				label: 'Mui'
-			}
+			{ key: 'javascript', label: 'Javascript' },
+			{ key: 'typescript', label: 'Typescript' },
+			{ key: 'next', label: 'Next' },
+			{ key: 'vite', label: 'Vite' },
+			{ key: 'react', label: 'React' },
+			{ key: 'tailwind', label: 'Tailwind' },
+			{ key: 'tanstack', label: 'Tanstack' },
+			{ key: 'shadcn', label: 'shadcn' },
+			{ key: 'mui', label: 'Mui' }
 		]
 	},
 	{
 		key: 'backend',
 		label: 'Backend',
 		items: [
-			{
-				key: 'node',
-				label: 'Node'
-			},
-			{
-				key: 'nestjs',
-				label: 'Nestjs'
-			},
-			{
-				key: 'express',
-				label: 'Express'
-			},
-			{
-				key: 'koa',
-				label: 'KoaJs'
-			},
-			{
-				key: 'python',
-				label: 'Python'
-			},
-			{
-				key: 'django',
-				label: 'Django'
-			},
-			{
-				key: 'csharp',
-				label: 'C Sharp'
-			},
-			{
-				key: 'dotnet',
-				label: '.NET'
-			},
-			{
-				key: 'mongodb',
-				label: 'MongoDB'
-			},
-			{
-				key: 'postgresql',
-				label: 'PostgreSQL'
-			},
-			{
-				key: 'sqlite',
-				label: 'SQLite'
-			},
-			{
-				key: 'supabase',
-				label: 'Supabase'
-			}
+			{ key: 'node', label: 'Node' },
+			{ key: 'nestjs', label: 'Nestjs' },
+			{ key: 'express', label: 'Express' },
+			{ key: 'koa', label: 'KoaJs' },
+			{ key: 'python', label: 'Python' },
+			{ key: 'django', label: 'Django' },
+			{ key: 'csharp', label: 'C Sharp' },
+			{ key: 'dotnet', label: '.NET' },
+			{ key: 'mongodb', label: 'MongoDB' },
+			{ key: 'postgresql', label: 'PostgreSQL' },
+			{ key: 'sqlite', label: 'SQLite' },
+			{ key: 'supabase', label: 'Supabase' }
 		]
 	},
 	{
 		key: 'cloud',
 		label: 'Cloud Services & Monitoring',
 		items: [
-			{
-				key: 'vercel',
-				label: 'Vercel'
-			},
-			{
-				key: 'cloudflare',
-				label: 'Cloudflare'
-			},
-			{
-				key: 'aws',
-				label: 'AWS'
-			},
-			{
-				key: 'sentry',
-				label: 'Sentry'
-			},
-			{
-				key: 'posthog',
-				label: 'Posthog'
-			},
-			{
-				key: 'mixpanel',
-				label: 'Mixpanel'
-			}
+			{ key: 'vercel', label: 'Vercel' },
+			{ key: 'cloudflare', label: 'Cloudflare' },
+			{ key: 'aws', label: 'AWS' },
+			{ key: 'sentry', label: 'Sentry' },
+			{ key: 'posthog', label: 'Posthog' },
+			{ key: 'mixpanel', label: 'Mixpanel' },
+			{ key: 'githubactions', label: 'Github Actions' }
 		]
 	},
 	{
 		key: 'security',
 		label: 'Security',
 		items: [
-			{
-				key: 'zap',
-				label: 'Zap Scan'
-			},
-			{
-				key: 'dependabot',
-				label: 'Dependabot'
-			},
-			{
-				key: 'scrut',
-				label: 'Scrut Automation'
-			},
-			{
-				key: 'semgrep',
-				label: 'Semgrep'
-			}
+			{ key: 'zap', label: 'Zap Scan' },
+			{ key: 'dependabot', label: 'Dependabot' },
+			{ key: 'scrut', label: 'Scrut Automation' },
+			{ key: 'semgrep', label: 'Semgrep' }
 		]
 	},
 	{
 		key: 'other',
 		label: 'Other Tools & Frameworks',
 		items: [
-			{
-				key: 'electron',
-				label: 'Electron'
-			},
-			{
-				key: 'prismic',
-				label: 'Prismic CMS'
-			},
-
-			{
-				key: 'notion',
-				label: 'Notion API'
-			},
-			{
-				key: 'zed',
-				label: 'Zed'
-			},
-			{
-				key: 'vim',
-				label: 'Vim'
-			},
-			{
-				key: 'github',
-				label: 'Github'
-			},
-			{
-				key: 'gitlab',
-				label: 'Gitlab'
-			}
+			{ key: 'docker', label: 'Docker' },
+			{ key: 'git', label: 'Git' },
+			{ key: 'electron', label: 'Electron' },
+			{ key: 'prismic', label: 'Prismic CMS' },
+			{ key: 'notion', label: 'Notion API' },
+			{ key: 'zed', label: 'Zed' },
+			{ key: 'vim', label: 'Vim' },
+			{ key: 'github', label: 'Github' },
+			{ key: 'gitlab', label: 'Gitlab' }
 		]
 	}
 ]
