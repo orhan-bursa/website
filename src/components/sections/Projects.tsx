@@ -24,7 +24,7 @@ const PROJECTS = [
 		title: 'Hasret Ozan Sevim Website',
 		description: 'Researcher Portfolio & Blog',
 		stack: ['Nextjs', 'Notion API', 'Typescript', 'Tailwind', 'Tanstack/query'],
-		url: 'https://hasretozansevim.info/'
+		url: 'https://hasretozansevim.site/'
 	},
 	{
 		title: 'Hilal Visits',
