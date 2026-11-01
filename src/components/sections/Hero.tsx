@@ -12,7 +12,7 @@ const LINKS = [
 	},
 	{
 		label: 'contact',
-		path: 'mailto:bursaorhann@gmail.com/'
+		path: 'mailto:bursaorhann@gmail.com'
 	},
 	{
 		label: 'cv',
@@ -27,17 +27,18 @@ export default function Hero() {
 			<h1 className="font-main mb-4 text-6xl font-bold tracking-tighter sm:text-7xl">
 				Orhan Bursa
 			</h1>
-			<h2 className="text-foreground/90 mb-2 text-xl">Fullstack developer, app builder</h2>
+			<p className="text-foreground/90 mb-2 text-xl">Fullstack developer, app builder</p>
 			<div className="flex items-center justify-center gap-2">
 				{LINKS.map(link => (
 					<Link
 						target="_blank"
+						rel={link.path.startsWith('http') ? 'noopener noreferrer' : undefined}
 						key={link.label}
 						href={link.path}
 						className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
 						download={link?.download}
 					>
-						<p>{link.label}</p>
+						{link.label}
 					</Link>
 				))}
 			</div>

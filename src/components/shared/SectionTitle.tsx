@@ -10,7 +10,7 @@ interface Props {
 export default function SectionTitle({ title, className, textClassName }: Props) {
 	return (
 		<div className={cn('mt-6 mb-3 text-lg', className)}>
-			<p
+			<h2
 				className={cn(
 					'font-alt w-max select-none',
 					'border-b border-transparent duration-500',
@@ -19,7 +19,7 @@ export default function SectionTitle({ title, className, textClassName }: Props)
 				)}
 			>
 				{title}
-			</p>
+			</h2>
 		</div>
 	)
 }

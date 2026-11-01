@@ -67,13 +67,13 @@ export default function Projects() {
 			<SectionTitle title="projects" />
 			<div className="flex flex-col gap-4">
 				{PROJECTS.map((project, ind) => (
-					<div key={ind} className="space-y-1">
+					<article key={ind} className="space-y-1">
 						{project.url ? (
-							<Link href={project.url} target="_blank">
-								<p className="text-xl font-semibold hover:underline">{project.title}</p>
+							<Link href={project.url} target="_blank" rel="noopener noreferrer">
+								<h3 className="text-xl font-semibold hover:underline">{project.title}</h3>
 							</Link>
 						) : (
-							<p className="text-xl font-semibold select-none">{project.title}</p>
+							<h3 className="text-xl font-semibold select-none">{project.title}</h3>
 						)}
 						<p className="text-foreground-secondary text-sm">{project.description}</p>
 						<div className="flex flex-wrap gap-1">
@@ -98,7 +98,7 @@ export default function Projects() {
 								'private'
 							)}
 						</p>
-					</div>
+					</article>
 				))}
 			</div>
 		</PageSection>

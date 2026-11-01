@@ -84,17 +84,20 @@ export default function TechStack() {
 			<div>
 				{TECH_STACK_GROUPED.map(({ label, items }, ind) => (
 					<div key={ind} className="mb-4 space-y-2">
-						<p className="text-foreground-secondary text-start">{label}</p>
+						<h3 className="text-foreground-secondary text-start">{label}</h3>
 						<ul className="flex flex-wrap gap-2 duration-300">
 							{items.map((item, i) => (
 								<li
 									key={i}
 									className="bg-background-secondary text-foreground-secondary flex w-max items-center gap-2 rounded px-1.5 py-1"
 								>
-									<span className="bg-background flex h-8 w-8 items-center justify-center rounded [&>svg]:h-6 [&>svg]:w-6 [&>svg]:fill-white">
+									<span
+										aria-hidden="true"
+										className="bg-background flex h-8 w-8 items-center justify-center rounded [&>svg]:h-6 [&>svg]:w-6 [&>svg]:fill-white"
+									>
 										{SVGs[item.key as keyof typeof SVGs]}
 									</span>
-									<p>{item.label}</p>
+									<span>{item.label}</span>
 								</li>
 							))}
 						</ul>

@@ -1,6 +1,5 @@
-'use client'
-
 import Link from 'next/link'
+import BackToTopButton from '../shared/BackToTopButton'
 
 const LINKS = [
 	{
@@ -46,46 +45,37 @@ export default function Footer() {
 					<p className="text-foreground/60">or reach out to me from</p>
 					<ul className="mb-2 flex gap-2">
 						{LINKS.map(link => (
-							<Link
-								key={link.label}
-								target="_blank"
-								rel="noopener noreferrer"
-								href={link.path}
-								className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
-							>
-								<p>{link.label}</p>
-							</Link>
+							<li key={link.label}>
+								<Link
+									target="_blank"
+									rel="noopener noreferrer"
+									href={link.path}
+									className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
+								>
+									{link.label}
+								</Link>
+							</li>
 						))}
 					</ul>
 
 					<p className="text-foreground/60">socials</p>
 					<ul className="flex gap-2">
 						{SOCIALS.map(link => (
-							<Link
-								key={link.label}
-								target="_blank"
-								rel="noopener noreferrer"
-								href={link.path}
-								className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
-							>
-								<p>{link.label}</p>
-							</Link>
+							<li key={link.label}>
+								<Link
+									target="_blank"
+									rel="noopener noreferrer"
+									href={link.path}
+									className="text-foreground-secondary hover:text-foreground underline-offset-2 hover:underline"
+								>
+									{link.label}
+								</Link>
+							</li>
 						))}
 					</ul>
 				</div>
 
-				<button
-					className="hover:text-foreground hover:bg-foreground/20 hover:border-foreground/40 text-foreground/60 h-max w-max cursor-pointer rounded border border-transparent p-0.5 duration-300"
-					onClick={() => {
-						window.scrollTo({
-							top: 0,
-							left: 0,
-							behavior: 'smooth'
-						})
-					}}
-				>
-					&#8593; back to top
-				</button>
+				<BackToTopButton />
 			</div>
 			<p className="text-foreground/40 mb-1">© {new Date().getFullYear()} Orhan Bursa</p>
 			<p className="text-foreground/40 text-xs">
