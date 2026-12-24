@@ -21,6 +21,13 @@ export default function About() {
 					, I primarily work on frontend development using Next.js. In my free time, I build web &
 					desktop applications or explore other areas of technology.
 				</p>
+				<p>
+					I am currently working on contract-based side projects. If you have a project in mind,{' '}
+					<Link href="mailto:bursaorhann@gmail.com" className="hover:text-foreground underline">
+						email
+					</Link>{' '}
+					me.
+				</p>
 			</div>
 		</PageSection>
 	)
