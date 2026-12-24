@@ -18,7 +18,7 @@ const PROJECTS = [
 			'Polar.sh',
 			'Stripe'
 		],
-		url: 'https://www.pozset.com/'
+		url: ''
 	},
 	{
 		title: 'Hasret Ozan Sevim Website',

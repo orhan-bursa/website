@@ -21,18 +21,6 @@ export default function About() {
 					, I primarily work on frontend development using Next.js. In my free time, I build web &
 					desktop applications or explore other areas of technology.
 				</p>
-				<p>
-					Currently I am working on{' '}
-					<Link
-						href={'https://www.pozset.com'}
-						target="_blank"
-						rel="noopener noreferrer"
-						className="hover:text-foreground underline"
-					>
-						Pozset
-					</Link>
-					, a web app that helps you generate images for e-commerce, using Gemini.
-				</p>
 			</div>
 		</PageSection>
 	)
