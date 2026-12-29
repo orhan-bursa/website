@@ -11,7 +11,7 @@ export default function About() {
 					I am a fullstack developer based in Ankara, Turkey, experienced in modern web development.
 					At{' '}
 					<Link
-						href={'https://recruspace.com'}
+						href="https://recruspace.com"
 						target="_blank"
 						rel="noopener noreferrer"
 						className="hover:text-foreground underline"
@@ -27,6 +27,18 @@ export default function About() {
 						email
 					</Link>{' '}
 					me.
+				</p>
+				<p>
+					I also like sudoku,{' '}
+					<Link
+						href="https://sudoku.orhanbursa.com"
+						target="_blank"
+						rel="noopener noreferrer"
+						className="hover:text-foreground underline"
+					>
+						click
+					</Link>{' '}
+					here if you want to play.
 				</p>
 			</div>
 		</PageSection>
